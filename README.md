@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img alt="Abhay Varshit Aripirala, Full-Stack Developer, AI and LLM Engineering" src="assets/banner-dark.svg" width="100%">
+<source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="banner-light.svg">
+<img alt="Abhay Varshit Aripirala, Full-Stack Developer, AI and LLM Engineering" src="banner-dark.svg" width="100%">
   </picture>
 </p>
 
